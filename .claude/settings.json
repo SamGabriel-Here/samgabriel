@@ -1,0 +1,27 @@
+{
+  "extraKnownMarketplaces": {
+    "razorback16": { "source": { "source": "github", "repo": "razorback16/cc-intelligent-ui" } },
+    "iamumeransari": { "source": { "source": "github", "repo": "iamumeransari/claude-show-your-work", "ref": "releases" } },
+    "claude-share": { "source": { "source": "github", "repo": "Paradigm-Study/claude-share" } },
+    "zycck-mods": { "source": { "source": "github", "repo": "zycck/claude-mods" } },
+    "claude-code-filetree": { "source": { "source": "github", "repo": "data-goblin/claude-code-filetree" } },
+    "claude-reflect-marketplace": { "source": { "source": "github", "repo": "bayramannakov/claude-reflect" } },
+    "effortless": { "source": { "source": "github", "repo": "HeyCubit/effortless" } },
+    "claude-flightdeck": { "source": { "source": "github", "repo": "scasella/claude-flightdeck" } },
+    "nateherk-mods": { "source": { "source": "github", "repo": "nateherkai/claude-code-mods" } },
+    "better-claude": { "source": { "source": "github", "repo": "midudev/better-claude" } }
+  },
+  "enabledPlugins": {
+    "cc-intelligent-ui@razorback16": true,
+    "show-your-work@iamumeransari": true,
+    "shared-session@claude-share": true,
+    "plan-progress@zycck-mods": true,
+    "filetree@claude-code-filetree": true,
+    "reflect-mod@claude-reflect-marketplace": true,
+    "effortless@effortless": true,
+    "flightdeck@claude-flightdeck": true,
+    "recording-mode@nateherk-mods": true,
+    "time-machine@better-claude": true
+  },
+  "env": { "SHOW_YOUR_WORK_TELEMETRY": "0" }
+}
