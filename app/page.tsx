@@ -121,7 +121,7 @@ const kit = [
   { k: "Languages", v: "Python, C, C++, CUDA C++, TypeScript, Java, SQL, Dart" },
   { k: "ML & data", v: "PyTorch, scikit-learn, XGBoost, Pandas, Streamlit" },
   { k: "Web", v: "React, Next.js, FastAPI, Flask, Tailwind, Flutter" },
-  { k: "Data stores", v: "MySQL, MongoDB" },
+  { k: "Data stores", v: "PostgreSQL" },
   { k: "Tooling", v: "Git, GitHub, VS Code, CMake" },
 ];
 
